@@ -26,19 +26,20 @@ export default function GoogleAnalytics({ gaId }: { gaId: string }) {
       return;
     }
 
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() {
+      // eslint-disable-next-line prefer-rest-params
+      window.dataLayer?.push(arguments);
+    };
+    window.gtag('consent', 'default', { analytics_storage: 'granted' });
+    window.gtag('js', new Date());
+    window.gtag('config', gaId, { anonymize_ip: true });
+
     const script = document.createElement('script');
     script.async = true;
     script.src = `https://www.googletagmanager.com/gtag/js?id=${gaId}`;
     script.dataset.gaId = gaId;
     document.head.appendChild(script);
-
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function gtag(...args: unknown[]) {
-      window.dataLayer?.push(args);
-    };
-    window.gtag('consent', 'default', { analytics_storage: 'granted' });
-    window.gtag('js', new Date());
-    window.gtag('config', gaId, { anonymize_ip: true });
   }, [consentido, gaId]);
 
   return null;
