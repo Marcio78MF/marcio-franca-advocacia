@@ -24,7 +24,7 @@ export const SITE_CONFIG = {
   linkedin: 'https://linkedin.com/in/marciofrancaadvocacia',
   googleBusiness: 'https://www.google.com/maps/search/?api=1&query=M%C3%A1rcio+Jr.+Fran%C3%A7a+Advocacia+Jur%C3%ADdica+Rio+Branco+AC',
   gaId: 'G-PZ12CBPS2L', // Google Analytics 4 — fluxo Marcio Franca Advocacia
-  gscVerification: '', // Substituir pela chave de verificação do Search Console
+  gscVerification: 'gFccvmts52SJ0ud3ZhMmeu32sYr8ARmTFdwHsYkIpEA',
   avisoLegal: 'Este site possui finalidade exclusivamente informativa. O envio de informações pelo formulário ou WhatsApp não constitui contratação automática nem garante resultado. Cada caso depende de análise individualizada.',
   avisoConteudo: 'Este conteúdo é informativo e não substitui consulta jurídica individualizada.',
 };
