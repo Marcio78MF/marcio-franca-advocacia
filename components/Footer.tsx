@@ -15,18 +15,18 @@ export default function Footer() {
       <div className={`container ${styles.inner}`}>
         {/* Marca */}
         <div className={styles.colBrand}>
-          <Link href="/" className={styles.logo} aria-label="Márcio Jr. França Advocacia - Página Inicial">
+          <Link href="/" className={styles.logo} aria-label="Márcio Jr. França Advocacia Jurídica - Página Inicial">
             <div className={styles.logoImgWrap}>
               <Image
                 src="/images/logo-mf.jpg"
-                alt="Logo Márcio Jr. França Advocacia"
+                alt="Logo Márcio Jr. França Advocacia Jurídica"
                 width={44}
                 height={44}
                 className={styles.logoImg}
               />
             </div>
             <div>
-              <div className={styles.logoNome}>Márcio Jr. França Advocacia</div>
+              <div className={styles.logoNome}>Márcio Jr. França Advocacia Jurídica</div>
               <div className={styles.logoOab}>{SITE_CONFIG.oab}</div>
             </div>
           </Link>
@@ -49,6 +49,8 @@ export default function Footer() {
         <nav className={styles.col} aria-label="Informações">
           <h4 className={styles.colTitulo}>Informações</h4>
           <ul className={styles.linkList}>
+            <li><a href="https://www.marciofranca.adv.br/" target="_blank" rel="noopener noreferrer" className={styles.footerLink}>Site institucional (outras áreas) ↗</a></li>
+            <li><a href="https://g.page/r/CaK2pOYL9RWqEBM/review" target="_blank" rel="noopener noreferrer" className={styles.footerLink}>Avaliações no Google ↗</a></li>
             <li><Link href="/blog/bpc-loas-negado-o-que-fazer" className={styles.footerLink}>BPC negado: o que fazer</Link></li>
             <li><Link href="/politica-de-privacidade" className={styles.footerLink}>Política de Privacidade</Link></li>
             <li><CookieSettingsButton className={styles.footerLink} /></li>
@@ -91,7 +93,7 @@ export default function Footer() {
       <div className={styles.bottom}>
         <div className="container">
           <div className={styles.bottomInner}>
-            <p>© {anoAtual} {SITE_CONFIG.nome} – {SITE_CONFIG.oab}. Todos os direitos reservados.</p>
+            <p>© {anoAtual} Márcio Jr. França Advocacia Jurídica – {SITE_CONFIG.oab}. Todos os direitos reservados.</p>
             <p className={styles.bottomAviso}>
               Conteúdo de caráter meramente informativo, em conformidade com o Código de Ética e
               Disciplina da OAB e com o Provimento nº 205/2021 do Conselho Federal da OAB. O envio
