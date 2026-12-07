@@ -3,14 +3,11 @@ import { getPosts } from '@/lib/blog';
 import { gerarMetadata } from '@/lib/seo';
 import styles from './blog.module.css';
 
-export const metadata = {
-  ...gerarMetadata({
-    titulo: 'Central BPC/LOAS',
-    descricao: 'Informações organizadas sobre BPC/LOAS: deficiência, autismo, pessoa idosa, renda familiar, CadÚnico, avaliação e indeferimentos.',
-    slug: 'blog',
-  }),
-  robots: { index: false, follow: true },
-};
+export const metadata = gerarMetadata({
+  titulo: 'Central BPC/LOAS',
+  descricao: 'Informações organizadas sobre BPC/LOAS: deficiência, autismo, pessoa idosa, renda familiar, CadÚnico, avaliação e indeferimentos.',
+  slug: 'blog',
+});
 
 const DESTAQUES = [
   { slug: 'bpc-loas-negado-o-que-fazer', titulo: 'Meu BPC foi negado', texto: 'Entenda por que o motivo do indeferimento deve ser identificado antes de definir o próximo passo.' },
