@@ -93,7 +93,7 @@ export default function Footer() {
       <div className={styles.bottom}>
         <div className="container">
           <div className={styles.bottomInner}>
-            <p>© {anoAtual} Márcio Jr. França Advocacia Jurídica – {SITE_CONFIG.oab}. Todos os direitos reservados.</p>
+            <p>&copy; {anoAtual} Márcio Jr. França Advocacia Jurídica – {SITE_CONFIG.oab}. Todos os direitos reservados.</p>
             <p className={styles.bottomAviso}>
               Conteúdo de caráter meramente informativo, em conformidade com o Código de Ética e
               Disciplina da OAB e com o Provimento nº 205/2021 do Conselho Federal da OAB. O envio
