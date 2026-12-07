@@ -4,7 +4,7 @@
 // =====================================================
 
 export const SITE_CONFIG = {
-  nome: 'Márcio Jr. França Advocacia',
+  nome: 'Márcio Jr. França Advocacia Jurídica',
   nomeAdvogado: 'Dr. Márcio Jr. França',
   oab: 'OAB/AC 2.882',
   slogan: 'Advocacia técnica e estratégica em Rio Branco/AC',
@@ -22,7 +22,7 @@ export const SITE_CONFIG = {
   instagram: 'https://instagram.com/marcio4dv',
   facebook: 'https://facebook.com/marciofrancaadvocacia',
   linkedin: 'https://linkedin.com/in/marciofrancaadvocacia',
-  googleBusiness: 'https://www.google.com/search?q=Advocacia+Dr.+M%C3%A1rcio+Fran%C3%A7a',
+  googleBusiness: 'https://www.google.com/maps/search/?api=1&query=M%C3%A1rcio+Jr.+Fran%C3%A7a+Advocacia+Jur%C3%ADdica+Rio+Branco+AC',
   gaId: 'G-PZ12CBPS2L', // Google Analytics 4 — fluxo Marcio Franca Advocacia
   gscVerification: '', // Substituir pela chave de verificação do Search Console
   avisoLegal: 'Este site possui finalidade exclusivamente informativa. O envio de informações pelo formulário ou WhatsApp não constitui contratação automática nem garante resultado. Cada caso depende de análise individualizada.',
@@ -94,8 +94,6 @@ export const AREAS_ATUACAO: AreaAtuacao[] = [
         { id: 'pedido', texto: 'Já fez pedido no INSS?', opcoes: ['Sim, foi negado', 'Sim, está em análise', 'Ainda não fiz'] },
       ],
     },
-    videoId: 'dQw4w9WgXcQ',
-    videoTitulo: 'Entenda o BPC/LOAS',
     palavrasChave: ['BPC LOAS Rio Branco', 'advogado BPC Acre', 'benefício assistencial Rio Branco'],
   },
   {
