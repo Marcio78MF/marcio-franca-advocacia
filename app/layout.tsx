@@ -9,11 +9,13 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'sw
 const sora = Sora({ subsets: ['latin'], variable: '--font-sora', display: 'swap' });
 const cormorant = Cormorant_Garamond({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-cormorant', display: 'swap' });
 
+const DEFAULT_OG_IMAGE = '/images/dr-marcio-jr-franca-hero-banner.jpg';
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://bpc.marciofranca.adv.br'),
   title: {
     default: 'Márcio Jr. França - Advogado BPC LOAS Rio Branco Acre | OAB/AC 2.882',
-    template: `%s | ${SITE_CONFIG.nome}`,
+    template: `%s | Márcio Jr. França Advocacia Jurídica`,
   },
   description:
     'Informações sobre BPC/LOAS em Rio Branco e no Acre, incluindo requisitos, renda familiar, CadÚnico, avaliação biopsicossocial e análise de indeferimentos do INSS.',
@@ -31,7 +33,19 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
-    siteName: SITE_CONFIG.nome,
+    siteName: 'Márcio Jr. França Advocacia Jurídica',
+    images: [
+      {
+        url: DEFAULT_OG_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: 'Márcio Jr. França Advocacia Jurídica — BPC/LOAS em Rio Branco e no Acre',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: { index: true, follow: true },
   ...(SITE_CONFIG.gscVerification && {
