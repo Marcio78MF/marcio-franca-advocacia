@@ -5,6 +5,9 @@ import { SITE_CONFIG } from './data';
 // SEO UTILITIES - Metadata + Schema.org
 // =====================================================
 
+const FIRM_NAME = 'Márcio Jr. França Advocacia Jurídica';
+const DEFAULT_OG_IMAGE = 'https://bpc.marciofranca.adv.br/images/dr-marcio-jr-franca-hero-banner.jpg';
+
 type MetadataParams = {
   titulo: string;
   descricao?: string;
@@ -24,12 +27,12 @@ export function gerarMetadata({
   tipo = 'website',
   imagem,
 }: MetadataParams): Metadata {
-  const tituloCompleto = `${titulo} | ${SITE_CONFIG.nome}`;
+  const tituloCompleto = `${titulo} | ${FIRM_NAME}`;
   const descricaoFinal = descricao || SITE_CONFIG.descricao;
   const url = `https://bpc.marciofranca.adv.br/${slug}`;
-  const imageObj = imagem
-    ? [{ url: imagem.startsWith('http') ? imagem : `https://bpc.marciofranca.adv.br${imagem}` }]
-    : [];
+  const resolvedImage = imagem
+    ? (imagem.startsWith('http') ? imagem : `https://bpc.marciofranca.adv.br${imagem}`)
+    : DEFAULT_OG_IMAGE;
 
   return {
     metadataBase: new URL('https://bpc.marciofranca.adv.br'),
@@ -47,16 +50,16 @@ export function gerarMetadata({
       title: tituloCompleto,
       description: descricaoFinal,
       url,
-      siteName: SITE_CONFIG.nome,
+      siteName: FIRM_NAME,
       locale: 'pt_BR',
       type: tipo,
-      ...(imagem && { images: imageObj }),
+      images: [{ url: resolvedImage, width: 1200, height: 630, alt: tituloCompleto }],
     },
     twitter: {
       card: 'summary_large_image',
       title: tituloCompleto,
       description: descricaoFinal,
-      ...(imagem && { images: [imagem.startsWith('http') ? imagem : `https://bpc.marciofranca.adv.br${imagem}`] }),
+      images: [resolvedImage],
     },
     alternates: {
       canonical: url,
@@ -69,9 +72,10 @@ export function gerarSchemaEscritorio() {
   return {
     '@context': 'https://schema.org',
     '@type': ['LegalService', 'Attorney', 'LocalBusiness'],
-    name: SITE_CONFIG.nome,
+    name: FIRM_NAME,
     description: SITE_CONFIG.descricao,
     url: 'https://bpc.marciofranca.adv.br',
+    image: DEFAULT_OG_IMAGE,
     telephone: SITE_CONFIG.telefone,
     email: SITE_CONFIG.email,
     address: {
@@ -120,7 +124,9 @@ export function gerarSchemaEscritorio() {
       identifier: SITE_CONFIG.oab,
     },
     sameAs: [
+      'https://www.marciofranca.adv.br/',
       SITE_CONFIG.instagram,
+      'https://x.com/franca4dv',
       SITE_CONFIG.facebook,
       SITE_CONFIG.linkedin,
     ].filter(Boolean),
@@ -147,7 +153,7 @@ export function gerarSchemaArtigo(artigo: {
     },
     publisher: {
       '@type': 'Organization',
-      name: SITE_CONFIG.nome,
+      name: FIRM_NAME,
     },
     datePublished: artigo.criadoEm,
     url: `https://bpc.marciofranca.adv.br/blog/${artigo.slug}`,
