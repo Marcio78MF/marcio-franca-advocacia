@@ -14,10 +14,18 @@ export const metadata: Metadata = {
     'Informações sobre BPC/LOAS para pessoas idosas e pessoas com deficiência em Rio Branco e no Acre. Requisitos, renda familiar, CadÚnico e análise de indeferimentos do INSS.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'BPC/LOAS em Rio Branco e no Acre | Márcio Jr. França Advocacia',
+    title: 'BPC/LOAS em Rio Branco e no Acre | Márcio Jr. França Advocacia Jurídica',
     description:
       'Informações sobre BPC/LOAS para pessoas idosas e pessoas com deficiência em Rio Branco e no Acre. Requisitos, renda familiar, CadÚnico e análise de indeferimentos do INSS.',
     url: 'https://bpc.marciofranca.adv.br/',
+    images: [
+      {
+        url: '/images/dr-marcio-jr-franca-hero-banner.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'BPC/LOAS em Rio Branco e no Acre — Márcio Jr. França Advocacia Jurídica',
+      },
+    ],
   },
 };
 
@@ -161,7 +169,7 @@ export default function Home() {
             </p>
 
             <p className={styles.heroNota}>
-              Márcio Jr. França Advocacia — atuação administrativa e judicial em questões
+              Márcio Jr. França Advocacia Jurídica — atuação administrativa e judicial em questões
               relacionadas ao BPC/LOAS no Acre. OAB/AC 2.882.
             </p>
 
@@ -185,7 +193,7 @@ export default function Home() {
             </div>
 
             <p className={styles.heroWhatsLink}>
-              Prefere falar pelo WhatsApp?{' '}
+              <span>Prefere falar pelo WhatsApp?</span>{' '}
               <TrackedLink
                 href={WHATSAPP_GERAL}
                 target="_blank"
