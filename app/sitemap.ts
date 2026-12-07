@@ -6,8 +6,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: base, lastModified: agora, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${base}/blog`, lastModified: agora, changeFrequency: 'weekly', priority: 0.9 },
     {
       url: `${base}/blog/bpc-loas-negado-o-que-fazer`,
+      lastModified: agora,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${base}/blog/bpc-bolsa-familia-renda`,
       lastModified: agora,
       changeFrequency: 'monthly',
       priority: 0.8,
@@ -53,6 +60,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: agora,
       changeFrequency: 'monthly',
       priority: 0.8,
+    },
+    {
+      url: `${base}/politica-de-privacidade`,
+      lastModified: agora,
+      changeFrequency: 'yearly',
+      priority: 0.3,
     },
   ];
 }
