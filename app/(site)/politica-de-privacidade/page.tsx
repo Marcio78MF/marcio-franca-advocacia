@@ -8,7 +8,7 @@ export const metadata = {
     descricao: 'Política de privacidade do escritório Márcio Jr. França Advocacia. Entenda como lidamos com a proteção de dados em conformidade com a LGPD.',
     slug: 'politica-de-privacidade',
   }),
-  
+};  
 
 export default function PoliticaPrivacidadePage() {
   return (
