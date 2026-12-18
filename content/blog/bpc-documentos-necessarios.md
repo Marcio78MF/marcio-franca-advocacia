@@ -50,7 +50,7 @@ Entenda como funcionam as duas etapas de avaliação do INSS em /blog/pericia-av
 - **Segurança de dados (LGPD):** jamais forneça sua senha do Gov.br ou do Meu INSS a terceiros desconhecidos; o acompanhamento por advogado ocorre mediante procuração formal
 - **Acompanhamento de exigências:** após o protocolo, acompanhe periodicamente o andamento para não perder prazos de cumprimento de exigência ou recurso administrativo
 
-> Se o benefício já foi indeferido ou está em exigência, confira as orientações em /blog/bpc-loas-negado-o-que-fazer.
+**Benefício já negado ou em exigência?** Confira as orientações completas em /blog/bpc-loas-negado-o-que-fazer.
 
 ---
 
