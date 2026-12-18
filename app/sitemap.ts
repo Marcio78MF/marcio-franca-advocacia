@@ -62,6 +62,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${base}/blog/bpc-documentos-necessarios`,
+      lastModified: agora,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${base}/politica-de-privacidade`,
       lastModified: agora,
       changeFrequency: 'yearly',
