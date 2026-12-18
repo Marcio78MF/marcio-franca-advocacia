@@ -34,6 +34,13 @@ export default function CookieConsent() {
     return () => window.removeEventListener('open-cookie-settings', abrirPreferencias);
   }, []);
 
+  useEffect(() => {
+    document.documentElement.dataset.cookieBannerOpen = visivel ? 'true' : 'false';
+    return () => {
+      delete document.documentElement.dataset.cookieBannerOpen;
+    };
+  }, [visivel]);
+
   const aceitar = () => {
     localStorage.setItem(CONSENT_KEY, 'accepted');
     localStorage.removeItem('cookie-consent');
